@@ -1,0 +1,16 @@
+﻿# Fichiers objets
+*.o
+
+# Executables
+*.exe
+*.out
+
+# Dossier de compilation
+build/
+
+# Fichiers temporaires
+*.tmp
+
+# Configuration des editeurs
+.vscode/
+.idea/
