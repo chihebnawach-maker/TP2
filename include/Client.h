@@ -4,7 +4,7 @@
 class Client 
 {
     private:
-     std::string Id_;
+     std::string id_;
      std::string nom_;
      std::string prenom_;
     public:
