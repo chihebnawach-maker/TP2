@@ -34,8 +34,7 @@ int Date::getAnnee() const
 // Vérifier si une année est bissextile
 bool Date::estBissextile(int annee_ )
 {
-    return (annee_ % 400 == 0) ||
-           (annee_ % 4 == 0 && annee_ % 100 != 0);
+    return (annee_ % 400 == 0) ||(annee_ % 4 == 0 && annee_ % 100 != 0);
 }
 
 // Vérifier si une date est valide
