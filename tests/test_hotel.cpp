@@ -5,7 +5,7 @@
 
 int main()
 {
-    std::cout << "    TEST CLASSE HOTEL  " << std::endl;
+    std::cout << "      TEST CLASSE HOTEL  " << std::endl;
 
     try
     {
@@ -23,9 +23,9 @@ int main()
         Chambre c2(102, "Double", 125.0);
         Chambre c3(103, "Suite", 210.0);
 
-        h1.ajouterChambre(c1);
-        h1.ajouterChambre(c2);
-        h1.ajouterChambre(c3);
+        h1.ajouterChambre(101);
+        h1.ajouterChambre(102);
+        h1.ajouterChambre(103);
 
         std::cout << "\nNombre de chambres : "<< h1.getNombreChambres() << std::endl;
                   
@@ -42,20 +42,20 @@ int main()
         }
 
         // TEST4:Ajouter un numéro déjà existant
-        std::cout << "\nTest chambre en double :" << std::endl;
+        std::cout << "\n Test chambre en double :" << std::endl;
 
         Chambre c4(101, "Suite", 250.0);
-        h1.ajouterChambre(c4);
+        h1.ajouterChambre(101);
     }
     catch (const std::exception& e)
     {
         std::cerr << "Erreur : " << e.what() << std::endl;
     }
 
-    // TEST 5 : Supprimer une chambre
+    // TEST5:Supprimer une chambre
     try
     {
-        std::cout << "\nSuppression de la chambre c2 :" << std::endl;
+        std::cout << "\n Suppression de la chambre c2 :" << std::endl;
 
         
         Hotel h2("HOTEL02", "Grand Hotel", "Paris");
@@ -64,13 +64,13 @@ int main()
         h2.ajouterChambre(Chambre(102, "Double", 125.0));
         h2.ajouterChambre(Chambre(103, "Suite", 210.0));
 
-        h2.supprimerChambre(c2);
+        h2.supprimerChambre(102);
 
         std::cout << "Nombre de chambres apres suppression : "<< h2.getNombreChambres() << std::endl;
                   
 
         // TEST6:Supprimer une chambre inexistante
-        h2.supprimerChambre(c8);
+        h2.supprimerChambre(329);
     }
     catch (const std::exception& e)
     {
