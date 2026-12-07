@@ -64,18 +64,20 @@ void Hotel::ajouterChambre(const Chambre& chambre)
 }
 
 // Supprimer une chambre
-void Hotel::supprimerChambre( )
+
+void Hotel::supprimerChambre(int numero)
 {
-   for (const Chambre& c : chambres_)
+    for (auto it = chambres_.begin(); it != chambres_.end(); ++it)
     {
-        if (!(c.getNumero() == chambre.getNumero()))
+        if (it->getNumero() == numero)
         {
-            throw std::invalid_argument( "Ce numero de chambre n'existe pas dans cet hotel !");
-               
+            chambres_.erase(it);
+            return;
         }
     }
 
-    chambres_.erase(chambre.getNumero());
+    throw std::invalid_argument(
+        "Cette chambre n'existe pas dans cet hotel !");
 }
 
 // Nombre de chambres
