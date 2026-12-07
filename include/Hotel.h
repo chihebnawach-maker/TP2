@@ -1,15 +1,30 @@
 #pragma once 
 #include <string>
+#include <vector>
+#include "Chambre.h"
 
 
 class Hotel {
     private:
-    std::string idh_;
-    std::string nomh_;
+    //les attributs 
+    std::string idHotel_;
+    std::string nom_;
     std::string villeh_;
-    double nb_chambre_;
-    public:
-    Hotel (const std::string& idh , const std::string& nomh,const std::string& villeh,double nb_chambre);
-    
+    std::vector<Chambre> chambres_;
 
-}
+    public:
+    //Constructeur
+    Hotel (const std::string& idh , const std::string& nomh,const std::string& villeh,double nb_chambre);
+    //getters
+    const std::string& getIdh() const;
+    const std::string& getNomh() const;
+    const std::string& getVille() const;
+    const std::vector<Chambre>& getChambres() const;
+
+    //Setters
+    void ajouterChambre(const Chambre& chambre);
+    void supprimerChambre(Chambre& chambre);
+
+    //Nombre de chambres
+    std::size_t getNombreChambres() const;
+};
